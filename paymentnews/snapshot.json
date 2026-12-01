@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-11-30T08:36:26.059745+00:00",
+  "generatedAt": "2026-12-01T02:26:11.843191+00:00",
   "sourceCount": 4,
   "feedFailures": [],
   "articles": [
+    {
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "published": "2026-11-30T10:00:00Z",
+      "source": "European Central Bank",
+      "kind": "Primary institution",
+      "topic": "Policy"
+    },
     {
       "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
       "summary": "",
@@ -103,15 +112,6 @@
       "topic": "Research"
     },
     {
-      "title": "Frank Elderson: Smart supervision for small banks",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
-      "published": "2026-11-16T13:00:00Z",
-      "source": "European Central Bank",
-      "kind": "Primary institution",
-      "topic": "Policy"
-    },
-    {
       "title": "Decoding the cyber-AI nexus",
       "summary": "The rapid evolution of artificial intelligence (AI) is reshaping the cyber threat landscape, with significant implications for financial stability in the euro area. This special feature explores the complex interplay between AI and cybersecurity, highlighting how advanced AI models are enabling atta",
       "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
@@ -119,15 +119,6 @@
       "source": "European Central Bank Publications",
       "kind": "Primary institution",
       "topic": "AI"
-    },
-    {
-      "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-      "published": "2026-11-16T08:30:00Z",
-      "source": "European Central Bank",
-      "kind": "Primary institution",
-      "topic": "Security"
     },
     {
       "title": "The impact of monetary policy on productivity",
