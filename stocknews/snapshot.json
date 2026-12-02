@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-01T02:53:15.614608+00:00",
+  "generatedAt": "2026-12-02T03:19:01.421828+00:00",
   "sourceCount": 2,
   "feedFailures": [],
   "articles": [
+    {
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "summary": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "published": "2026-12-01T21:00:52Z",
+      "source": "U.S. Securities and Exchange Commission",
+      "kind": "Regulatory release",
+      "topic": "Markets"
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "published": "2026-12-01T21:00:00Z",
+      "source": "Federal Reserve",
+      "kind": "Central bank publication",
+      "topic": "Markets"
+    },
     {
       "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
       "summary": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
@@ -166,15 +184,6 @@
       "topic": "Markets"
     },
     {
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "published": "2026-10-07T18:00:00Z",
-      "source": "Federal Reserve",
-      "kind": "Central bank publication",
-      "topic": "Markets"
-    },
-    {
       "title": "SEC Seeks Final Judgment Against Former Western Asset Co-CIO Ken Leech in Cherry Picking Case",
       "summary": "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment officer of registered investment adviser Western Asset Management Company LLC, whom the SEC…",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-103-sec-seeks-final-judgment-against-former-western-asset-co-cio-ken-leech-cherry-picking-case",
@@ -254,15 +263,6 @@
       "source": "U.S. Securities and Exchange Commission",
       "kind": "Regulatory release",
       "topic": "Security"
-    },
-    {
-      "title": "SEC Charges Registered Investment Adviser Zoe Financial for Failure to Disclose Conflict of Interest",
-      "summary": "The Securities and Exchange Commission today announced settled charges against New York-based investment adviser Zoe Financial Inc. for failing to fully and fairly disclose material facts concerning conflicts of interest to its clients and prospective…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-94-sec-charges-registered-investment-adviser-zoe-financial-failure-disclose-conflict-interest",
-      "published": "2026-09-28T17:46:30Z",
-      "source": "U.S. Securities and Exchange Commission",
-      "kind": "Regulatory release",
-      "topic": "Markets"
     }
   ]
 }
