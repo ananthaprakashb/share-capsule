@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-01T02:26:11.843191+00:00",
+  "generatedAt": "2026-12-02T02:52:23.322772+00:00",
   "sourceCount": 4,
   "feedFailures": [],
   "articles": [
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "published": "2026-12-01T21:00:00Z",
+      "source": "Federal Reserve",
+      "kind": "Primary institution",
+      "topic": "Payments"
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "published": "2026-12-01T08:00:00Z",
+      "source": "European Central Bank",
+      "kind": "Primary institution",
+      "topic": "Policy"
+    },
     {
       "title": "Piero Cipollone: Interview with The Asian Banker",
       "summary": "",
