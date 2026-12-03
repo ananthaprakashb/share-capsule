@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:52:23.322772+00:00",
+  "generatedAt": "2026-12-03T07:40:29.118805+00:00",
   "sourceCount": 4,
   "feedFailures": [],
   "articles": [
@@ -81,24 +81,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
       "published": "2026-11-20T15:00:00Z",
       "source": "Federal Reserve",
-      "kind": "Primary institution",
-      "topic": "Policy"
-    },
-    {
-      "title": "Boris Vujčić: Financial Stability Review - November 2026",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-      "published": "2026-11-18T09:00:00Z",
-      "source": "European Central Bank",
-      "kind": "Primary institution",
-      "topic": "Policy"
-    },
-    {
-      "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-      "published": "2026-11-18T09:00:00Z",
-      "source": "European Central Bank",
       "kind": "Primary institution",
       "topic": "Policy"
     },
