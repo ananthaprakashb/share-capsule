@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-04T08:05:52.162016+00:00",
+  "generatedAt": "2026-12-04T21:05:19.802877+00:00",
   "sourceCount": 2,
   "feedFailures": [],
   "articles": [
+    {
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "summary": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "published": "2026-12-04T13:55:00Z",
+      "source": "U.S. Securities and Exchange Commission",
+      "kind": "Regulatory release",
+      "topic": "Markets"
+    },
+    {
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "summary": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "published": "2026-12-04T11:47:02Z",
+      "source": "U.S. Securities and Exchange Commission",
+      "kind": "Regulatory release",
+      "topic": "Security"
+    },
     {
       "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
       "summary": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
@@ -245,24 +263,6 @@
       "source": "U.S. Securities and Exchange Commission",
       "kind": "Regulatory release",
       "topic": "Security"
-    },
-    {
-      "title": "SEC Charges Two Individuals With Orchestrating Fraud Scheme That Targeted Veterans",
-      "summary": "The Securities and Exchange Commission today announced charges against Christopher Kenji Dinelli and Jacob David “Kobe” Frankel for allegedly orchestrating a fraud scheme that raised more than $8.7 million from 35 investors through their fund, Beyond…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-97-sec-charges-two-individuals-orchestrating-fraud-scheme-targeted-veterans",
-      "published": "2026-09-30T16:42:15Z",
-      "source": "U.S. Securities and Exchange Commission",
-      "kind": "Regulatory release",
-      "topic": "Security"
-    },
-    {
-      "title": "SEC Proposes Amendments to Expand Responsible Retailization of Private Markets",
-      "summary": "The Securities and Exchange Commission today voted to propose rule amendments that would facilitate capital formation in the public and private markets by expanding retail investor choice and promoting innovation in regulated fund structures while…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-96-sec-proposes-amendments-expand-responsible-retailization-private-markets",
-      "published": "2026-09-30T15:45:00Z",
-      "source": "U.S. Securities and Exchange Commission",
-      "kind": "Regulatory release",
-      "topic": "Markets"
     }
   ]
 }
