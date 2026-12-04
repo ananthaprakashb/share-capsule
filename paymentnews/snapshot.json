@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:59:50.587547+00:00",
+  "generatedAt": "2026-12-04T20:57:00.609096+00:00",
   "sourceCount": 4,
   "feedFailures": [],
   "articles": [
@@ -40,15 +40,6 @@
       "topic": "Policy"
     },
     {
-      "title": "Card payments edge past cash in shops; euro area consumers want both",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-      "published": "2026-11-25T10:00:00Z",
-      "source": "European Central Bank",
-      "kind": "Primary institution",
-      "topic": "Payments"
-    },
-    {
       "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
       "summary": "",
       "url": "https://www.ecb.europa.eu//pub/pdf/other/ecb.introproposalTRM2026.en.pdf",
@@ -56,15 +47,6 @@
       "source": "European Central Bank Publications",
       "kind": "Primary institution",
       "topic": "Policy"
-    },
-    {
-      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-      "published": "2026-11-24T11:00:00Z",
-      "source": "European Central Bank",
-      "kind": "Primary institution",
-      "topic": "Security"
     },
     {
       "title": "The geography of financial frictions",
