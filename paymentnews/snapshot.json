@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-10T22:58:40.111591+00:00",
+  "generatedAt": "2026-12-11T15:18:09.748114+00:00",
   "sourceCount": 4,
   "feedFailures": [],
   "articles": [
+    {
+      "title": "The foundations of resilience: institutional frameworks and macroprudential policy implementation",
+      "summary": "Effective macroprudential policy relies on a well-designed institutional framework to counter inaction bias and respond promptly to systemic risks. Drawing on recent European Central Bank (ECB) research, this article examines how governance structures shape the implementation of two key instruments—",
+      "url": "https://www.ecb.europa.eu//press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202611_01.en.html",
+      "published": "2026-12-11T09:00:00Z",
+      "source": "European Central Bank Publications",
+      "kind": "Primary institution",
+      "topic": "Security"
+    },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -101,15 +110,6 @@
       "source": "European Central Bank Publications",
       "kind": "Primary institution",
       "topic": "Research"
-    },
-    {
-      "title": "Decoding the cyber-AI nexus",
-      "summary": "The rapid evolution of artificial intelligence (AI) is reshaping the cyber threat landscape, with significant implications for financial stability in the euro area. This special feature explores the complex interplay between AI and cybersecurity, highlighting how advanced AI models are enabling atta",
-      "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
-      "published": "2026-11-16T09:00:00Z",
-      "source": "European Central Bank Publications",
-      "kind": "Primary institution",
-      "topic": "AI"
     },
     {
       "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check ",
