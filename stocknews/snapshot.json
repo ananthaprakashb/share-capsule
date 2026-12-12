@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-11T15:33:38.216372+00:00",
+  "generatedAt": "2026-12-12T09:50:43.523278+00:00",
   "sourceCount": 2,
   "feedFailures": [],
   "articles": [
+    {
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "published": "2026-12-11T19:00:00Z",
+      "source": "U.S. Securities and Exchange Commission",
+      "kind": "Regulatory release",
+      "topic": "Markets"
+    },
+    {
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "published": "2026-12-11T17:39:07Z",
+      "source": "U.S. Securities and Exchange Commission",
+      "kind": "Regulatory release",
+      "topic": "Markets"
+    },
+    {
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "published": "2026-12-11T16:18:00Z",
+      "source": "U.S. Securities and Exchange Commission",
+      "kind": "Regulatory release",
+      "topic": "Markets"
+    },
     {
       "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
       "summary": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
@@ -242,33 +269,6 @@
       "summary": "The U.S. Securities and Exchange Commission (SEC) and the Financial Services Agency of Japan (FSA) convened the Autumn SEC-FSA Financial Regulatory Dialogue in Tokyo on Oct. 19, 2026.The SEC–FSA Dialogue builds upon longstanding efforts between the two…",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dialogue",
       "published": "2026-10-20T12:51:00Z",
-      "source": "U.S. Securities and Exchange Commission",
-      "kind": "Regulatory release",
-      "topic": "Markets"
-    },
-    {
-      "title": "SEC Announces Roundtable on Machine-Understandable Data in the Age of Super Intelligence",
-      "summary": "The Securities and Exchange Commission announced today that it will host a roundtable on November 9, 2026, to discuss the use of machine-understandable data and Super Intelligence (SI) and related risks and costs.“In the age of SI, high-quality…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-106-sec-announces-roundtable-machine-understandable-data-age-super-intelligence",
-      "published": "2026-10-19T17:19:43Z",
-      "source": "U.S. Securities and Exchange Commission",
-      "kind": "Regulatory release",
-      "topic": "Markets"
-    },
-    {
-      "title": "SEC Small Business Advisory Committee to Discuss IPO Modernization and Regulation Crowdfunding",
-      "summary": "The Securities and Exchange Commission’s Small Business Capital Formation Advisory Committee announced that it will hold a meeting on Tuesday, October 27, 2026, at 10 a.m. to continue discussing IPO modernization and explore potential policy…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
-      "published": "2026-10-14T14:30:47Z",
-      "source": "U.S. Securities and Exchange Commission",
-      "kind": "Regulatory release",
-      "topic": "Markets"
-    },
-    {
-      "title": "SEC Proposes Expanding Securities Eligible for Cross Trading by Registered Funds",
-      "summary": "The Securities and Exchange Commission today proposed amendments to the Investment Company Act “cross-trading rule,” which permits transactions in securities between a registered fund and its affiliates under certain conditions. The proposed amendments…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-104-sec-proposes-expanding-securities-eligible-cross-trading-registered-funds",
-      "published": "2026-10-09T14:59:00Z",
       "source": "U.S. Securities and Exchange Commission",
       "kind": "Regulatory release",
       "topic": "Markets"
