@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-14T14:23:31.013403+00:00",
+  "generatedAt": "2026-12-15T14:03:47.886381+00:00",
   "sourceCount": 4,
   "feedFailures": [],
   "articles": [
+    {
+      "title": "ECB selects design for new euro banknotes",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "published": "2026-12-14T16:40:00Z",
+      "source": "European Central Bank",
+      "kind": "Primary institution",
+      "topic": "Policy"
+    },
+    {
+      "title": "Report on surveys on potential new euro banknote designs",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pubbydate/2026/html/ecb.banknotedesigns_202612_short.en.html",
+      "published": "2026-12-14T16:40:00Z",
+      "source": "European Central Bank Publications",
+      "kind": "Primary institution",
+      "topic": "Research"
+    },
     {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
