@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-18T05:32:24.805319+00:00",
-  "sourceCount": 4,
-  "feedFailures": [],
+  "generatedAt": "2026-12-18T12:56:04.073024+00:00",
+  "sourceCount": 3,
+  "feedFailures": [
+    "ecb-research"
+  ],
   "articles": [
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -92,15 +94,6 @@
       "source": "Federal Reserve",
       "kind": "Primary institution",
       "topic": "Payments"
-    },
-    {
-      "title": "Piero Cipollone: Interview with The Banker",
-      "summary": "",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "published": "2026-12-01T08:00:00Z",
-      "source": "European Central Bank",
-      "kind": "Primary institution",
-      "topic": "Policy"
     },
     {
       "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
