@@ -1,10 +1,19 @@
 {
-  "generatedAt": "2026-12-21T05:49:49.140267+00:00",
+  "generatedAt": "2026-12-21T15:39:35.393700+00:00",
   "sourceCount": 3,
   "feedFailures": [
     "ecb-research"
   ],
   "articles": [
+    {
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "summary": "",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "published": "2026-12-21T11:00:00Z",
+      "source": "European Central Bank",
+      "kind": "Primary institution",
+      "topic": "Policy"
+    },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
