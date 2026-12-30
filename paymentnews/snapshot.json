@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:43:12.767848+00:00",
+  "generatedAt": "2026-12-30T19:39:55.328991+00:00",
   "sourceCount": 3,
   "feedFailures": [
     "ecb-research"
@@ -166,15 +166,6 @@
       "source": "European Central Bank Publications",
       "kind": "Primary institution",
       "topic": "AI"
-    },
-    {
-      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check ",
-      "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-      "published": "2026-11-12T18:30:00Z",
-      "source": "Federal Reserve",
-      "kind": "Primary institution",
-      "topic": "Payments"
     }
   ]
 }
